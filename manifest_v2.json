@@ -28,9 +28,9 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "0.0.0",
+      "version": "1.0.0",
       "file_name": "downloads/flux_band10_v1.1.face",
-      "versionCode": 0,
+      "versionCode": 65536,
       "updatelogs": [
         {
           "version": "0.0.1",
@@ -39,9 +39,9 @@
       ]
     },
     "xmb10nfc": {
-      "version": "0.0.0",
+      "version": "1.0.0",
       "file_name": "downloads/flux_band10_v1.1.face",
-      "versionCode": 0,
+      "versionCode": 65536,
       "updatelogs": [
         {
           "version": "0.0.1",
@@ -50,9 +50,9 @@
       ]
     },
     "xmb10p": {
-      "version": "0.0.0",
+      "version": "1.0.0",
       "file_name": "downloads/flux_band10pro_v1.1.face",
-      "versionCode": 0,
+      "versionCode": 65536,
       "updatelogs": [
         {
           "version": "0.0.1",
@@ -61,9 +61,9 @@
       ]
     },
     "xmb11": {
-      "version": "0.0.0",
+      "version": "1.0.0",
       "file_name": "downloads/flux_band10_v1.1.face",
-      "versionCode": 0,
+      "versionCode": 65536,
       "updatelogs": [
         {
           "version": "0.0.1",
@@ -72,9 +72,9 @@
       ]
     },
     "xmb11nfc": {
-      "version": "0.0.0",
+      "version": "1.0.0",
       "file_name": "downloads/flux_band10_v1.1.face",
-      "versionCode": 0,
+      "versionCode": 65536,
       "updatelogs": [
         {
           "version": "0.0.1",
@@ -83,9 +83,9 @@
       ]
     },
     "xmb9": {
-      "version": "0.0.0",
+      "version": "1.0.0",
       "file_name": "downloads/flux_band9_v1.1.face",
-      "versionCode": 0,
+      "versionCode": 65536,
       "updatelogs": [
         {
           "version": "0.0.1",
@@ -94,9 +94,9 @@
       ]
     },
     "xmb9p": {
-      "version": "0.0.0",
+      "version": "1.0.0",
       "file_name": "downloads/flux_band9pro_v1.1.face",
-      "versionCode": 0,
+      "versionCode": 65536,
       "updatelogs": [
         {
           "version": "0.0.1",
