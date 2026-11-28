@@ -3,7 +3,7 @@
     "id": "979821740601",
     "restype": "watchface",
     "name": "流光 · FLUX",
-    "description": "流光 · FLUX 是一款专为小米手环 9 Pro / 10 Pro 打造的极简动态流光表盘。\n表盘以雕塑感大数字搭配 40fps 柔化液态光潮，每一秒如潮汐般丝滑推进，整分温柔回落。\n内置日落橙、冰川蓝、翡翠绿、星云紫、鎏金黄 5 套配色，长按日期即可切换并自动记忆。配备独立原生低功耗息屏 AOD，兼顾日常观感、省电防烧屏与自由长按换盘体验。",
+    "description": "流光 · FLUX 是一款专为小米手环 9 / 10 / 11 及 9 Pro / 10 Pro 打造的极简动态流光表盘。\n表盘以雕塑感大数字搭配柔化液态光潮，每一秒如潮汐般丝滑推进，整分温柔回落。\n内置日落橙、冰川蓝、翡翠绿、星云紫、鎏金黄 5 套配色，长按顶部日期即可切换并自动记忆。配备独立原生低功耗息屏 AOD，兼顾日常观感、省电防烧屏与自由长按换盘体验。",
     "preview": [
       "media/promo_2_5colors_1200x800.webp",
       "media/promo_3_aod_detail_1200x800.webp",
@@ -28,79 +28,79 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "0.0.0",
+      "version": "1.1.1",
       "file_name": "downloads/flux_band10_v1.1.face",
-      "versionCode": 0,
+      "versionCode": 1,
       "updatelogs": [
         {
-          "version": "0.0.1",
-          "content": "修复了重启Bug"
+          "version": "1.1.1",
+          "content": "修复切换表盘可能重启的问题，优化内存占用与生命周期销毁"
         }
       ]
     },
     "xmb10nfc": {
-      "version": "0.0.0",
+      "version": "1.1.1",
       "file_name": "downloads/flux_band10_v1.1.face",
-      "versionCode": 0,
+      "versionCode": 1,
       "updatelogs": [
         {
-          "version": "0.0.1",
-          "content": "修复了重启Bug"
+          "version": "1.1.1",
+          "content": "修复切换表盘可能重启的问题，优化内存占用与生命周期销毁"
         }
       ]
     },
     "xmb10p": {
-      "version": "0.0.0",
+      "version": "1.1.1",
       "file_name": "downloads/flux_band10pro_v1.1.face",
-      "versionCode": 0,
+      "versionCode": 1,
       "updatelogs": [
         {
-          "version": "0.0.1",
-          "content": "修复了重启Bug"
+          "version": "1.1.1",
+          "content": "修复切换表盘可能重启的问题，优化内存占用与生命周期销毁"
         }
       ]
     },
     "xmb11": {
-      "version": "0.0.0",
+      "version": "1.1.1",
       "file_name": "downloads/flux_band10_v1.1.face",
-      "versionCode": 0,
+      "versionCode": 1,
       "updatelogs": [
         {
-          "version": "0.0.1",
-          "content": "修复了重启Bug"
+          "version": "1.1.1",
+          "content": "修复切换表盘可能重启的问题，优化内存占用与生命周期销毁"
         }
       ]
     },
     "xmb11nfc": {
-      "version": "0.0.0",
+      "version": "1.1.1",
       "file_name": "downloads/flux_band10_v1.1.face",
-      "versionCode": 0,
+      "versionCode": 1,
       "updatelogs": [
         {
-          "version": "0.0.1",
-          "content": "修复了重启Bug"
+          "version": "1.1.1",
+          "content": "修复切换表盘可能重启的问题，优化内存占用与生命周期销毁"
         }
       ]
     },
     "xmb9": {
-      "version": "0.0.0",
+      "version": "1.1.1",
       "file_name": "downloads/flux_band9_v1.1.face",
-      "versionCode": 0,
+      "versionCode": 1,
       "updatelogs": [
         {
-          "version": "0.0.1",
-          "content": "修复了重启Bug"
+          "version": "1.1.1",
+          "content": "修复切换表盘可能重启的问题，优化内存占用与生命周期销毁"
         }
       ]
     },
     "xmb9p": {
-      "version": "0.0.0",
+      "version": "1.1.1",
       "file_name": "downloads/flux_band9pro_v1.1.face",
-      "versionCode": 0,
+      "versionCode": 1,
       "updatelogs": [
         {
-          "version": "0.0.1",
-          "content": "修复了重启Bug"
+          "version": "1.1.1",
+          "content": "修复切换表盘可能重启的问题，优化内存占用与生命周期销毁"
         }
       ]
     }
