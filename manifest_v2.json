@@ -7,10 +7,11 @@
     "preview": [
       "media/promo_2_5colors_1200x800.webp",
       "media/promo_3_aod_detail_1200x800.webp",
+      "media/promo_animated_flux_1200x800.webp",
       "media/promo_4_author_1200x800.webp"
     ],
     "icon": "media/logo_flux_512.png",
-    "cover": "media/cover_flux_3d_1200x800.webp",
+    "cover": "media/cover_flux_3d_1200x800.png",
     "author": [
       {
         "name": "infatuation326",
@@ -43,12 +44,12 @@
     },
     "xmb11": {
       "version": "0.0.0",
-      "file_name": "downloads/flux_band11_v1.1.face",
+      "file_name": "downloads/flux_band10_v1.1.face",
       "versionCode": 0
     },
     "xmb11nfc": {
       "version": "0.0.0",
-      "file_name": "downloads/flux_band11_v1.1.face",
+      "file_name": "downloads/flux_band10_v1.1.face",
       "versionCode": 0
     },
     "xmb9": {
@@ -62,5 +63,9 @@
       "versionCode": 0
     }
   },
-  "ext": {}
+  "ext": {
+    "wallpaperGenerator": {
+      "configUrl": "https://raw.githubusercontent.com/infatuation326/astrobox-resource-979821740601/main/wallpaper/wallpaper.json"
+    }
+  }
 }
