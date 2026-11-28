@@ -30,42 +30,80 @@
     "xmb10": {
       "version": "0.0.0",
       "file_name": "downloads/flux_band10_v1.1.face",
-      "versionCode": 0
+      "versionCode": 0,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "修复了重启Bug"
+        }
+      ]
     },
     "xmb10nfc": {
       "version": "0.0.0",
       "file_name": "downloads/flux_band10_v1.1.face",
-      "versionCode": 0
+      "versionCode": 0,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "修复了重启Bug"
+        }
+      ]
     },
     "xmb10p": {
       "version": "0.0.0",
       "file_name": "downloads/flux_band10pro_v1.1.face",
-      "versionCode": 0
+      "versionCode": 0,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "修复了重启Bug"
+        }
+      ]
     },
     "xmb11": {
       "version": "0.0.0",
       "file_name": "downloads/flux_band10_v1.1.face",
-      "versionCode": 0
+      "versionCode": 0,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "修复了重启Bug"
+        }
+      ]
     },
     "xmb11nfc": {
       "version": "0.0.0",
       "file_name": "downloads/flux_band10_v1.1.face",
-      "versionCode": 0
+      "versionCode": 0,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "修复了重启Bug"
+        }
+      ]
     },
     "xmb9": {
       "version": "0.0.0",
       "file_name": "downloads/flux_band9_v1.1.face",
-      "versionCode": 0
+      "versionCode": 0,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "修复了重启Bug"
+        }
+      ]
     },
     "xmb9p": {
       "version": "0.0.0",
       "file_name": "downloads/flux_band9pro_v1.1.face",
-      "versionCode": 0
+      "versionCode": 0,
+      "updatelogs": [
+        {
+          "version": "0.0.1",
+          "content": "修复了重启Bug"
+        }
+      ]
     }
   },
-  "ext": {
-    "wallpaperGenerator": {
-      "configUrl": "https://raw.githubusercontent.com/infatuation326/astrobox-resource-979821740601/main/wallpaper/wallpaper.json"
-    }
-  }
+  "ext": {}
 }
