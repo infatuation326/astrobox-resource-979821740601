@@ -3,7 +3,7 @@
     "id": "979821740601",
     "restype": "watchface",
     "name": "流光 · FLUX",
-    "description": "流光 · FLUX 是一款专为小米手环 9 Pro / 10 Pro 打造的极简动态流光表盘。\n表盘以雕塑感大数字搭配 40fps 柔化液态光潮，每一秒如潮汐般丝滑推进，整分温柔回落。\n内置日落橙、冰川蓝、翡翠绿、星云紫、鎏金黄 5 套配色，长按日期即可切换并自动记忆。配备独立原生低功耗息屏 AOD，兼顾日常观感、省电防烧屏与自由长按换盘体验。",
+    "description": "流光 · FLUX 是一款专为小米手环打造的极简动态流光表盘。\n表盘以雕塑感大数字搭配 40fps 柔化液态光潮，每一秒如潮汐般丝滑推进，整分温柔回落。\n内置日落橙、冰川蓝、翡翠绿、星云紫、鎏金黄、月光白、钛空灰 7 套配色，长按日期即可切换并自动记忆。配备独立原生低功耗息屏 AOD，兼顾日常观感、省电防烧屏与自由长按换盘体验。",
     "preview": [
       "media/promo_2_5colors_1200x800.webp",
       "media/promo_3_aod_detail_1200x800.webp",
@@ -28,10 +28,14 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "1.0.0",
-      "file_name": "downloads/flux_band10_v1.1.face",
-      "versionCode": 65536,
+      "version": "1.2.5",
+      "file_name": "downloads/flux_band10_v1.2.5.face",
+      "versionCode": 66053,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "-修复了小米手环10重启问题\n-修复了小米手环10 息屏不显示的问题\n-添加了月光白和钛空灰 2种配色\n-优化了切换颜色UI的大小，更便于操作\n-修复了一些其他已知问题"
+        },
         {
           "version": "0.0.1",
           "content": "修复了重启Bug"
@@ -39,10 +43,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/flux_band10_v1.1.face",
-      "versionCode": 65536,
+      "version": "1.2.5",
+      "file_name": "downloads/flux_band10_v1.2.5.face",
+      "versionCode": 66053,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "-修复了小米手环10重启问题\n-修复了小米手环10 息屏不显示的问题\n-添加了月光白和钛空灰 2种配色\n-优化了切换颜色UI的大小，更便于操作\n-修复了一些其他已知问题"
+        },
         {
           "version": "0.0.1",
           "content": "修复了重启Bug"
@@ -50,10 +58,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.0.0",
-      "file_name": "downloads/flux_band10pro_v1.1.face",
-      "versionCode": 65536,
+      "version": "1.2.5",
+      "file_name": "downloads/flux_band10pro_v1.2.5.face",
+      "versionCode": 66053,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "-修复了小米手环10重启问题\n-修复了小米手环10 息屏不显示的问题\n-添加了月光白和钛空灰 2种配色\n-优化了切换颜色UI的大小，更便于操作\n-修复了一些其他已知问题"
+        },
         {
           "version": "0.0.1",
           "content": "修复了重启Bug"
@@ -61,10 +73,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.0.0",
-      "file_name": "downloads/flux_band10_v1.1.face",
-      "versionCode": 65536,
+      "version": "1.2.5",
+      "file_name": "downloads/flux_band10_v1.2.5.face",
+      "versionCode": 66053,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "-修复了小米手环10重启问题\n-修复了小米手环10 息屏不显示的问题\n-添加了月光白和钛空灰 2种配色\n-优化了切换颜色UI的大小，更便于操作\n-修复了一些其他已知问题"
+        },
         {
           "version": "0.0.1",
           "content": "修复了重启Bug"
@@ -72,10 +88,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/flux_band10_v1.1.face",
-      "versionCode": 65536,
+      "version": "1.2.5",
+      "file_name": "downloads/flux_band10_v1.2.5.face",
+      "versionCode": 66053,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "-修复了小米手环10重启问题\n-修复了小米手环10 息屏不显示的问题\n-添加了月光白和钛空灰 2种配色\n-优化了切换颜色UI的大小，更便于操作\n-修复了一些其他已知问题"
+        },
         {
           "version": "0.0.1",
           "content": "修复了重启Bug"
@@ -83,10 +103,14 @@
       ]
     },
     "xmb9": {
-      "version": "1.0.0",
-      "file_name": "downloads/flux_band9_v1.1.face",
-      "versionCode": 65536,
+      "version": "1.2.5",
+      "file_name": "downloads/flux_band9_v1.2.5.face",
+      "versionCode": 66053,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "-修复了小米手环10重启问题\n-修复了小米手环10 息屏不显示的问题\n-添加了月光白和钛空灰 2种配色\n-优化了切换颜色UI的大小，更便于操作\n-修复了一些其他已知问题"
+        },
         {
           "version": "0.0.1",
           "content": "修复了重启Bug"
@@ -94,10 +118,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.0.0",
-      "file_name": "downloads/flux_band9pro_v1.1.face",
-      "versionCode": 65536,
+      "version": "1.2.5",
+      "file_name": "downloads/flux_band9pro_v1.2.5.face",
+      "versionCode": 66053,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "-修复了小米手环10重启问题\n-修复了小米手环10 息屏不显示的问题\n-添加了月光白和钛空灰 2种配色\n-优化了切换颜色UI的大小，更便于操作\n-修复了一些其他已知问题"
+        },
         {
           "version": "0.0.1",
           "content": "修复了重启Bug"
