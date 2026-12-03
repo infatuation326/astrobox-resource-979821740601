@@ -28,10 +28,14 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "1.2.6",
-      "file_name": "downloads/flux_band10_v1.2.6.face",
-      "versionCode": 66054,
+      "version": "1.2.7",
+      "file_name": "downloads/flux_band10_v1.2.7.face",
+      "versionCode": 66055,
       "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "-修复了时间不对的问题"
+        },
         {
           "version": "1.2.6",
           "content": "-修复了已知问题"
@@ -47,10 +51,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.2.6",
-      "file_name": "downloads/flux_band10_v1.2.6.face",
-      "versionCode": 66054,
+      "version": "1.2.7",
+      "file_name": "downloads/flux_band10_v1.2.7.face",
+      "versionCode": 66055,
       "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "-修复了时间不对的问题"
+        },
         {
           "version": "1.2.6",
           "content": "-修复了已知问题"
@@ -66,10 +74,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.2.6",
-      "file_name": "downloads/flux_band10pro_v1.2.6.face",
-      "versionCode": 66054,
+      "version": "1.2.7",
+      "file_name": "downloads/flux_band10pro_v1.2.7.face",
+      "versionCode": 66055,
       "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "-修复了时间不对的问题"
+        },
         {
           "version": "1.2.6",
           "content": "-修复了已知问题"
@@ -85,10 +97,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.2.6",
-      "file_name": "downloads/flux_band10_v1.2.6.face",
-      "versionCode": 66054,
+      "version": "1.2.7",
+      "file_name": "downloads/flux_band10_v1.2.7.face",
+      "versionCode": 66055,
       "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "-修复了时间不对的问题"
+        },
         {
           "version": "1.2.6",
           "content": "-修复了已知问题"
@@ -104,10 +120,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.2.6",
-      "file_name": "downloads/flux_band10_v1.2.6.face",
-      "versionCode": 66054,
+      "version": "1.2.7",
+      "file_name": "downloads/flux_band10_v1.2.7.face",
+      "versionCode": 66055,
       "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "-修复了时间不对的问题"
+        },
         {
           "version": "1.2.6",
           "content": "-修复了已知问题"
@@ -123,10 +143,14 @@
       ]
     },
     "xmb9": {
-      "version": "1.2.6",
-      "file_name": "downloads/flux_band9_v1.2.6.face",
-      "versionCode": 66054,
+      "version": "1.2.7",
+      "file_name": "downloads/flux_band9_v1.2.7.face",
+      "versionCode": 66055,
       "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "-修复了时间不对的问题"
+        },
         {
           "version": "1.2.6",
           "content": "-修复了已知问题"
@@ -142,10 +166,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.2.6",
-      "file_name": "downloads/flux_band9pro_v1.2.6.face",
-      "versionCode": 66054,
+      "version": "1.2.7",
+      "file_name": "downloads/flux_band9pro_v1.2.7.face",
+      "versionCode": 66055,
       "updatelogs": [
+        {
+          "version": "1.2.7",
+          "content": "-修复了时间不对的问题"
+        },
         {
           "version": "1.2.6",
           "content": "-修复了已知问题"
