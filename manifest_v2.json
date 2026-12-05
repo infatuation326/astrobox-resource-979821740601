@@ -28,10 +28,14 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "1.2.7",
-      "file_name": "downloads/flux_band10_v1.2.7.face",
-      "versionCode": 66055,
+      "version": "1.2.8",
+      "file_name": "downloads/flux_band10_v1.2.8.face",
+      "versionCode": 66056,
       "updatelogs": [
+        {
+          "version": "1.2.8",
+          "content": "-添加了英文支持\n-放大了日期显示\n-优化了小米手环10的兼容性\n-修复了一些已知漏洞"
+        },
         {
           "version": "1.2.7",
           "content": "-修复了时间不对的问题"
@@ -43,18 +47,18 @@
         {
           "version": "1.2.5",
           "content": "-修复了小米手环10重启问题\n-修复了小米手环10 息屏不显示的问题\n-添加了月光白和钛空灰 2种配色\n-优化了切换颜色UI的大小，更便于操作\n-修复了一些其他已知问题"
-        },
-        {
-          "version": "0.0.1",
-          "content": "修复了重启Bug"
         }
       ]
     },
     "xmb10nfc": {
-      "version": "1.2.7",
-      "file_name": "downloads/flux_band10_v1.2.7.face",
-      "versionCode": 66055,
+      "version": "1.2.8",
+      "file_name": "downloads/flux_band10_v1.2.8.face",
+      "versionCode": 66056,
       "updatelogs": [
+        {
+          "version": "1.2.8",
+          "content": "-添加了英文支持\n-放大了日期显示\n-优化了小米手环10的兼容性\n-修复了一些已知漏洞"
+        },
         {
           "version": "1.2.7",
           "content": "-修复了时间不对的问题"
@@ -66,18 +70,18 @@
         {
           "version": "1.2.5",
           "content": "-修复了小米手环10重启问题\n-修复了小米手环10 息屏不显示的问题\n-添加了月光白和钛空灰 2种配色\n-优化了切换颜色UI的大小，更便于操作\n-修复了一些其他已知问题"
-        },
-        {
-          "version": "0.0.1",
-          "content": "修复了重启Bug"
         }
       ]
     },
     "xmb10p": {
-      "version": "1.2.7",
-      "file_name": "downloads/flux_band10pro_v1.2.7.face",
-      "versionCode": 66055,
+      "version": "1.2.8",
+      "file_name": "downloads/flux_band10pro_v1.2.8.face",
+      "versionCode": 66056,
       "updatelogs": [
+        {
+          "version": "1.2.8",
+          "content": "-添加了英文支持\n-放大了日期显示\n-优化了小米手环10的兼容性\n-修复了一些已知漏洞"
+        },
         {
           "version": "1.2.7",
           "content": "-修复了时间不对的问题"
@@ -89,18 +93,18 @@
         {
           "version": "1.2.5",
           "content": "-修复了小米手环10重启问题\n-修复了小米手环10 息屏不显示的问题\n-添加了月光白和钛空灰 2种配色\n-优化了切换颜色UI的大小，更便于操作\n-修复了一些其他已知问题"
-        },
-        {
-          "version": "0.0.1",
-          "content": "修复了重启Bug"
         }
       ]
     },
     "xmb11": {
-      "version": "1.2.7",
-      "file_name": "downloads/flux_band10_v1.2.7.face",
-      "versionCode": 66055,
+      "version": "1.2.8",
+      "file_name": "downloads/flux_band10_v1.2.8.face",
+      "versionCode": 66056,
       "updatelogs": [
+        {
+          "version": "1.2.8",
+          "content": "-添加了英文支持\n-放大了日期显示\n-优化了小米手环10的兼容性\n-修复了一些已知漏洞"
+        },
         {
           "version": "1.2.7",
           "content": "-修复了时间不对的问题"
@@ -112,18 +116,18 @@
         {
           "version": "1.2.5",
           "content": "-修复了小米手环10重启问题\n-修复了小米手环10 息屏不显示的问题\n-添加了月光白和钛空灰 2种配色\n-优化了切换颜色UI的大小，更便于操作\n-修复了一些其他已知问题"
-        },
-        {
-          "version": "0.0.1",
-          "content": "修复了重启Bug"
         }
       ]
     },
     "xmb11nfc": {
-      "version": "1.2.7",
-      "file_name": "downloads/flux_band10_v1.2.7.face",
-      "versionCode": 66055,
+      "version": "1.2.8",
+      "file_name": "downloads/flux_band10_v1.2.8.face",
+      "versionCode": 66056,
       "updatelogs": [
+        {
+          "version": "1.2.8",
+          "content": "-添加了英文支持\n-放大了日期显示\n-优化了小米手环10的兼容性\n-修复了一些已知漏洞"
+        },
         {
           "version": "1.2.7",
           "content": "-修复了时间不对的问题"
@@ -135,18 +139,18 @@
         {
           "version": "1.2.5",
           "content": "-修复了小米手环10重启问题\n-修复了小米手环10 息屏不显示的问题\n-添加了月光白和钛空灰 2种配色\n-优化了切换颜色UI的大小，更便于操作\n-修复了一些其他已知问题"
-        },
-        {
-          "version": "0.0.1",
-          "content": "修复了重启Bug"
         }
       ]
     },
     "xmb9": {
-      "version": "1.2.7",
-      "file_name": "downloads/flux_band9_v1.2.7.face",
-      "versionCode": 66055,
+      "version": "1.2.8",
+      "file_name": "downloads/flux_band9_v1.2.8.face",
+      "versionCode": 66056,
       "updatelogs": [
+        {
+          "version": "1.2.8",
+          "content": "-添加了英文支持\n-放大了日期显示\n-优化了小米手环10的兼容性\n-修复了一些已知漏洞"
+        },
         {
           "version": "1.2.7",
           "content": "-修复了时间不对的问题"
@@ -158,18 +162,18 @@
         {
           "version": "1.2.5",
           "content": "-修复了小米手环10重启问题\n-修复了小米手环10 息屏不显示的问题\n-添加了月光白和钛空灰 2种配色\n-优化了切换颜色UI的大小，更便于操作\n-修复了一些其他已知问题"
-        },
-        {
-          "version": "0.0.1",
-          "content": "修复了重启Bug"
         }
       ]
     },
     "xmb9p": {
-      "version": "1.2.7",
-      "file_name": "downloads/flux_band9pro_v1.2.7.face",
-      "versionCode": 66055,
+      "version": "1.2.8",
+      "file_name": "downloads/flux_band9pro_v1.2.8.face",
+      "versionCode": 66056,
       "updatelogs": [
+        {
+          "version": "1.2.8",
+          "content": "-添加了英文支持\n-放大了日期显示\n-优化了小米手环10的兼容性\n-修复了一些已知漏洞"
+        },
         {
           "version": "1.2.7",
           "content": "-修复了时间不对的问题"
@@ -181,10 +185,6 @@
         {
           "version": "1.2.5",
           "content": "-修复了小米手环10重启问题\n-修复了小米手环10 息屏不显示的问题\n-添加了月光白和钛空灰 2种配色\n-优化了切换颜色UI的大小，更便于操作\n-修复了一些其他已知问题"
-        },
-        {
-          "version": "0.0.1",
-          "content": "修复了重启Bug"
         }
       ]
     }
